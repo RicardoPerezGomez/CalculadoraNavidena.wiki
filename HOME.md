@@ -7,3 +7,7 @@
 [SUMAR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/SUMAR)
 
 [RESTAR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/RESTAR)
+
+[PRODUCTO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/PRODUCTO)
+
+[DIVIDIR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/DIVIDIR)

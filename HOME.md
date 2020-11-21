@@ -15,3 +15,9 @@
 [DIVIDIR POR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/DIVIDIR-POR-CERO)
 
 [RAIZ CUADRADA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/RAIZ-CUADRADA)
+
+[RAIZ CUBICA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/RAIZ-CUBICA)
+
+[ERROR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/ERROR)
+
+[RESET](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/RESET)

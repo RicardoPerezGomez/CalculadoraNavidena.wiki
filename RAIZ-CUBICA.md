@@ -16,6 +16,8 @@ Y si la clave es incorrecta saldrá otro mensaje diciendo **"CLAVE INCORRECTA"**
 
 ![PASSWORD](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubicaPassword.png)
 
+![CLAVE CORRECTA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubicaPassword1.png)
+
 
 ![SEGUNDA CAJA DE TEXTO VALOR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubica2.png)
 

@@ -21,3 +21,9 @@ Y si la clave es incorrecta saldrá otro mensaje diciendo **"CLAVE INCORRECTA"**
 
 ![SEGUNDA CAJA DE TEXTO VALOR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubica2.png)
 
+![PRIMERA CAJA DE TEXTO VALOR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/Raizcubica4.png)
+
+![CLAVE INCORRECTA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubica3.png)
+
+![CLAVE INCORRECTA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubicaClaveIncorrecta.png)
+

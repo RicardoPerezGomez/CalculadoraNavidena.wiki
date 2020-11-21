@@ -2,7 +2,7 @@
 
 ![CALCULADORA NAVIDEÑA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/CalculadoraNavidena.png)
 
-**CONTENIDO**
+## **CONTENIDO**
 
 [SUMAR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/SUMAR)
 

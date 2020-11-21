@@ -1,4 +1,4 @@
-# Permite calcular la **"RAIZ CUBICA"** de un número
+## Permite calcular la **"RAIZ CUBICA"** de un número
 
 1. Introduce un número en la primera caja de texto.
 2. Introduce un número en la segunda caja de texto.
@@ -13,3 +13,9 @@ Si resulta que la primera caja de texto tiene el valor de cero, saldrá el mismo
 Y si la clave es incorrecta saldrá otro mensaje diciendo **"CLAVE INCORRECTA"**.
 
 ![UNO DE LOS CAMPOS TIENE QUE SER CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubica.png)
+
+![PASSWORD](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubicaPassword.png)
+
+
+![SEGUNDA CAJA DE TEXTO VALOR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubica2.png)
+

@@ -1,4 +1,4 @@
-Permite **DIVIDIR** dos números:
+## Permite **DIVIDIR** dos números:
 
 1. Introduce un número en la primera caja de texto.
 2. Introduce un número en la segunda caja de texto.

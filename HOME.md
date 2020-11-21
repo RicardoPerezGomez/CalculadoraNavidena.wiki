@@ -11,3 +11,5 @@
 [PRODUCTO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/PRODUCTO)
 
 [DIVIDIR](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/DIVIDIR)
+
+[DIVIDIR POR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki/DIVIDIR POR CERO)

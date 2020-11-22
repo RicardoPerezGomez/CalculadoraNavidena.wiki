@@ -27,5 +27,5 @@ Y si la clave es incorrecta saldrá otro mensaje diciendo **"CLAVE INCORRECTA"**
 
 ![CLAVE INCORRECTA](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/RaizCubicaClaveIncorrecta.png)
 
-[HOME](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)
+[**HOME**](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)
 

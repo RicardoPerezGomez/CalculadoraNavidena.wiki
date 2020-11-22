@@ -2,4 +2,4 @@ Al introducir en la segunda caja de texto el número **"CERO"** saldrá un mensa
 
 ![DIVISIÓN POR CERO](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/DividirCero.png)
 
-[HOME](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)
+[**HOME**](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)

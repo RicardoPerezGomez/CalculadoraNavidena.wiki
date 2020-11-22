@@ -9,4 +9,4 @@ El resultado aparecerá al lado de la etiqueta con el mismo nombre seguido de un
 
 ![RESTA DE LOS DOS NÚMEROS](https://github.com/RicardoPerezGomez/CalculadoraNavidena/blob/master/OneDrive/DAM_2019/workspaceJSE/CalculadoraNavide%C3%B1a/src/imagenes/Restar.png)
 
-[HOME](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)
+[**HOME**](https://github.com/RicardoPerezGomez/CalculadoraNavidena/wiki)
